@@ -1,0 +1,105 @@
+:root {
+    --primary-green: #4e8469; /* Main background */
+    --dark-green: #3a6351;    /* Header/Top gradient */
+    --light-gray: #e0e0e0;    /* Button/Task background */
+    --btn-blue: #5d5fef;      /* Get Started button */
+}
+
+/* Global Reset */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--primary-green);
+}
+
+/* Background Gradient for all pages */
+.welcome-section {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, var(--dark-green) 0%, var(--primary-green) 100%);
+    padding-bottom: 50px;
+}
+
+/* Navigation Bar Styling */
+.navbar {
+    background-color: #0b0b0b !important; /* Darkest black from your Figma */
+    padding: 15px 0;
+}
+
+.navbar-brand img {
+    border-radius: 50%;
+    background: white; /* Makes the logo stand out */
+}
+
+/* Rounded Button Styles (Match Figma exactly) */
+.btn-light {
+    background-color: var(--light-gray);
+    border: none;
+    font-weight: 500;
+    color: #333;
+}
+
+.btn-primary {
+    background-color: var(--btn-blue);
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Task Item Styling */
+.list-group-item {
+    background-color: var(--light-gray) !important;
+    border: none !important;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+/* Typography Enhancements */
+h1, h2 {
+    color: #000; /* Black titles as seen in Figma */
+}
+
+p, small {
+    color: #ffffff; /* White secondary text */
+}
+/* Profile Circle Styling */
+.profile-circle {
+    width: 130px;
+    height: 130px;
+    background-color: #f8f9fa;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 4px solid var(--dark-green);
+}
+
+.profile-circle img {
+    width: 80%;
+    height: auto;
+}
+
+/* Social Icon Circles */
+.social-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: transform 0.2s;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Background opacity for the card */
+.account-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+}

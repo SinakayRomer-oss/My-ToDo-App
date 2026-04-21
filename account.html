@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List - Account</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="welcome-section">
+
+    <nav class="navbar navbar-expand-lg navbar-dark mb-5">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="fs-4">📝 ToDo</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tasks.html">Tasks</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="account.html">Account</a></li>
+                    <li class="nav-item"><a class="nav-link" href="settings.html">Settings</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container text-center">
+        <div class="row justify-content-center">
+            <div class="col-md-5">
+                
+                <div class="profile-circle mb-4 mx-auto shadow-lg">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile Icon">
+                </div>
+
+                <h2 class="mb-4">User Account</h2>
+
+                <div class="account-card p-4 rounded-4 shadow-sm bg-opacity-10 bg-white">
+                    <div class="mb-3">
+                        <label class="text-white d-block text-start ms-3 mb-1"><small>Username</small></label>
+                        <input type="text" class="form-control rounded-pill py-3 border-0" placeholder="Write Username">
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label class="text-white d-block text-start ms-3 mb-1"><small>Password</small></label>
+                        <input type="password" class="form-control rounded-pill py-3 border-0" placeholder="Write Password">
+                    </div>
+
+                    <button class="btn btn-primary w-100 rounded-pill py-3 mb-4">Login</button>
+
+                    <p class="text-white small mb-3">Or sign in with</p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="https://www.facebook.com/login" class="social-icon bg-primary text-white">f</a>
+                        <a href="https://accounts.google.com/signin" class="social-icon bg-danger text-white">G</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

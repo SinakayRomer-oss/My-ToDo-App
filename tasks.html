@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="welcome-section">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">📝 ToDo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tasks.html">Tasks</a></li>
+                    <li class="nav-item"><a class="nav-link" href="account.html">Account</a></li>
+                    <li class="nav-item"><a class="nav-link" href="settings.html">Settings</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5 text-white">
+        <div class="text-center mb-4">
+            <h2 class="display-5">To Do List</h2>
+            <p>Create Task Quickly and Easily</p>
+        </div>
+
+        <div class="mx-auto" style="max-width: 500px;">
+            <h5 class="mb-3">Today</h5>
+            <div class="list-group gap-2">
+                <label class="list-group-item d-flex align-items-center rounded-pill border-0 shadow-sm py-3">
+                    <input class="form-check-input me-3" type="checkbox" value="">
+                    <span>Tasks</span>
+                </label>
+                <label class="list-group-item d-flex align-items-center rounded-pill border-0 shadow-sm py-3">
+                    <input class="form-check-input me-3" type="checkbox" value="">
+                    <span>Tasks</span>
+                </label>
+            </div>
+
+            <h5 class="mt-4 mb-3">Recently</h5>
+            <div class="list-group gap-2">
+                <label class="list-group-item d-flex align-items-center rounded-pill border-0 shadow-sm py-3">
+                    <input class="form-check-input me-3" type="checkbox" value="">
+                    <span>Tasks</span>
+                </label>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
